@@ -1,0 +1,173 @@
+.giftSection {
+  position: relative;
+}
+
+.giftVault {
+  background: rgba(255, 252, 246, 0.94);
+  border: 1.5px solid var(--border-gold-strong);
+  border-radius: 28px;
+  padding: clamp(2rem, 5vw, 3.4rem) clamp(1.25rem, 4vw, 2.75rem);
+  box-shadow: var(--shadow-royal);
+  text-align: center;
+}
+
+.closedBoxWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.65rem;
+}
+
+.giftBoxInteractive {
+  width: 170px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.giftLid {
+  position: relative;
+  width: 168px;
+  height: 36px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7e2538, #421321);
+  border: 2px solid var(--antique-gold-bright);
+  box-shadow: 0 8px 18px rgba(45, 11, 20, 0.25);
+}
+
+.ribbonBow {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 44px;
+  height: 16px;
+  border-radius: 999px;
+  background: var(--antique-gold-bright);
+  border: 2px solid #7a5b22;
+}
+
+.giftBody {
+  position: relative;
+  width: 148px;
+  height: 112px;
+  border-radius: 0 0 18px 18px;
+  background: linear-gradient(180deg, #641d2d 0%, #421321 100%);
+  border: 2px solid var(--antique-gold);
+  border-top: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 22px 42px rgba(45, 11, 20, 0.25);
+}
+
+.ribbonVert {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 18px;
+  background: rgba(227, 194, 125, 0.24);
+}
+
+.giftIcon {
+  position: relative;
+  z-index: 2;
+  color: var(--antique-gold-bright);
+}
+
+.openedContent {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.15rem;
+}
+
+.lottieBurst {
+  position: absolute;
+  top: -28px;
+  width: 160px;
+  height: 160px;
+  pointer-events: none;
+}
+
+.openedPill {
+  padding: 0.35rem 1.15rem;
+  border-radius: 999px;
+  background: rgba(100, 29, 45, 0.1);
+  border: 1px solid var(--border-gold);
+  color: var(--royal-maroon);
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.qrFrame {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.75rem;
+  margin-block: 0.5rem;
+}
+
+.qrDemoBox {
+  width: 168px;
+  height: 168px;
+  border-radius: 20px;
+  border: 2px dashed var(--antique-gold);
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  color: var(--deep-burgundy);
+}
+
+.qrIcon {
+  color: var(--royal-maroon);
+}
+
+.qrTag {
+  font-family: var(--font-serif-latin);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.upiPanel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.upiLabel {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ink-secondary);
+}
+
+.upiCode {
+  padding: 0.55rem 1.1rem;
+  border-radius: 12px;
+  background: rgba(200, 164, 93, 0.16);
+  border: 1px solid rgba(200, 164, 93, 0.55);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--deep-burgundy);
+}
+
+.upiNotice {
+  max-width: 580px;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+}
+
+.thankYouNote {
+  font-family: var(--font-serif-gu);
+  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+  font-weight: 600;
+  color: var(--royal-maroon);
+}

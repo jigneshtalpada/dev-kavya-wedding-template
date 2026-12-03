@@ -1,0 +1,240 @@
+.rsvpSection {
+  position: relative;
+}
+
+.rsvpEyebrow {
+  color: var(--antique-gold-bright);
+  background: rgba(200, 164, 93, 0.14);
+  border-color: rgba(227, 194, 125, 0.45);
+}
+
+.rsvpTitle {
+  color: var(--warm-ivory);
+}
+
+.rsvpSubtitle {
+  color: rgba(255, 248, 236, 0.84);
+}
+
+.rsvpCard {
+  background: linear-gradient(175deg, #fffdf8 0%, #fff4e0 100%);
+  color: var(--ink-primary);
+  border: 2px solid var(--antique-gold-bright);
+  border-radius: 30px;
+  padding: clamp(1.6rem, 4.5vw, 3.2rem);
+  box-shadow: 0 28px 68px rgba(15, 3, 7, 0.45);
+}
+
+.progressWrap {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.15rem;
+  border-bottom: 1px dashed rgba(200, 164, 93, 0.55);
+}
+
+.progressStep {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  opacity: 0.5;
+  transition: opacity 0.25s ease;
+}
+
+.progressActive {
+  opacity: 1;
+}
+
+.stepCircle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  background: rgba(200, 164, 93, 0.25);
+  color: var(--deep-burgundy);
+  flex-shrink: 0;
+}
+
+.progressActive .stepCircle {
+  background: var(--royal-maroon);
+  color: var(--warm-ivory);
+}
+
+.stepText {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--deep-burgundy);
+}
+
+.errorBanner {
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  background: rgba(200, 61, 50, 0.12);
+  border: 1px solid rgba(200, 61, 50, 0.5);
+  color: #8f1d14;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.stepBody {
+  display: grid;
+  gap: 1.15rem;
+}
+
+.fieldGroup {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.fieldLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-weight: 700;
+  font-size: 0.96rem;
+  color: var(--deep-burgundy);
+}
+
+.textInput,
+.textArea {
+  width: 100%;
+  padding: 0.88rem 1.05rem;
+  border-radius: 14px;
+  border: 1.5px solid rgba(200, 164, 93, 0.55);
+  background: #ffffff;
+  color: var(--ink-primary);
+  font-size: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.textInput:focus,
+.textArea:focus {
+  outline: none;
+  border-color: var(--royal-maroon);
+  box-shadow: 0 0 0 3px rgba(100, 29, 45, 0.14);
+}
+
+.choiceGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.choiceBtn {
+  padding: 1.1rem 1rem;
+  border-radius: 16px;
+  border: 1.5px solid var(--border-gold);
+  background: rgba(255, 255, 255, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: var(--deep-burgundy);
+  transition: all 0.22s ease;
+}
+
+.choiceSelected {
+  background: linear-gradient(135deg, #641d2d, #421321);
+  color: var(--warm-ivory);
+  border-color: var(--antique-gold-bright);
+  box-shadow: 0 12px 24px rgba(66, 19, 33, 0.22);
+}
+
+.guestSteppers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.guestPill {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  border: 1.5px solid var(--border-gold);
+  background: #ffffff;
+  font-family: var(--font-serif-gu);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--deep-burgundy);
+}
+
+.guestPillActive {
+  background: var(--royal-maroon);
+  color: var(--antique-gold-bright);
+  border-color: var(--royal-maroon);
+}
+
+.summaryPreview {
+  padding: 1rem 1.15rem;
+  border-radius: 16px;
+  background: rgba(200, 164, 93, 0.14);
+  border: 1px solid rgba(200, 164, 93, 0.45);
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.94rem;
+}
+
+.navActions {
+  margin-top: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.honestNote {
+  margin-top: 1.25rem;
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
+.successState {
+  text-align: center;
+  padding-block: 1rem;
+}
+
+.lottieSuccess {
+  width: 130px;
+  height: 130px;
+  margin-inline: auto;
+}
+
+.successTitle {
+  font-size: clamp(1.45rem, 2.8vw, 2rem);
+  color: var(--royal-maroon);
+  margin-bottom: 0.5rem;
+}
+
+.successBody {
+  max-width: 520px;
+  margin-inline: auto;
+  color: var(--ink-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.successActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+}
+
+@media (max-width: 640px) {
+  .progressWrap {
+    grid-template-columns: 1fr;
+    gap: 0.45rem;
+  }
+
+  .choiceGrid {
+    grid-template-columns: 1fr;
+  }
+}

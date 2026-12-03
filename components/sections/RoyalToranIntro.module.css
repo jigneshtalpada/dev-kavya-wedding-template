@@ -1,0 +1,262 @@
+.introOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  background: radial-gradient(circle at 50% 42%, #fffcf4 0%, #fff4df 58%, #f3dfbd 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+  padding-inline: 1rem;
+}
+
+.warmGlow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 45%, rgba(232, 185, 78, 0.25) 0%, rgba(200, 61, 50, 0.06) 45%, transparent 72%);
+  pointer-events: none;
+}
+
+.skipButton {
+  position: absolute;
+  top: 1.15rem;
+  right: 1.25rem;
+  z-index: 30;
+  padding: 0.48rem 1.05rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--warm-ivory);
+  background: rgba(66, 19, 33, 0.82);
+  border: 1px solid rgba(200, 164, 93, 0.65);
+  backdrop-filter: blur(8px);
+  transition: transform 0.22s ease, background-color 0.22s ease;
+}
+
+.skipButton:hover {
+  transform: translateY(-1px);
+  background: var(--royal-maroon);
+}
+
+.toranWrap {
+  position: relative;
+  z-index: 22;
+  width: 100vw;
+  max-width: 1440px;
+  pointer-events: none;
+}
+
+.toranSvg {
+  width: 100%;
+  height: auto;
+  max-height: 118px;
+  display: block;
+}
+
+.marigoldFrame {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 12;
+}
+
+.garlandLeft,
+.garlandRight {
+  position: absolute;
+  top: 64px;
+  bottom: 90px;
+  width: 24px;
+  background-image: radial-gradient(circle, #e8b94e 42%, #c83d32 45%, transparent 68%);
+  background-size: 22px 26px;
+  background-repeat: repeat-y;
+  opacity: 0.72;
+}
+
+.garlandLeft {
+  left: clamp(0.4rem, 2.5vw, 2.5rem);
+}
+
+.garlandRight {
+  right: clamp(0.4rem, 2.5vw, 2.5rem);
+}
+
+.doorsStage {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  z-index: 18;
+  pointer-events: none;
+}
+
+.doorPanel {
+  width: 50%;
+  height: 100%;
+  background:
+    linear-gradient(90deg, rgba(255, 215, 140, 0.06) 0%, transparent 18%, rgba(0, 0, 0, 0.25) 100%),
+    repeating-linear-gradient(
+      180deg,
+      #4b1c15 0px,
+      #59231b 36px,
+      #3f150f 72px
+    );
+  border-inline: 3px solid #c8a45d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  box-shadow: inset 0 0 80px rgba(20, 5, 10, 0.65);
+}
+
+.doorLeft {
+  border-right: 4px solid #e3c27d;
+}
+
+.doorRight {
+  border-left: 4px solid #e3c27d;
+}
+
+.doorCarving {
+  width: min(76%, 320px);
+  height: 66%;
+  border: 2px solid rgba(200, 164, 93, 0.55);
+  border-radius: 140px 140px 12px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: radial-gradient(circle at center, rgba(200, 164, 93, 0.1) 0%, transparent 65%);
+}
+
+.doorBrassRing {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 4px solid #e3c27d;
+  box-shadow: 0 0 18px rgba(232, 185, 78, 0.45);
+}
+
+.centerStage {
+  position: relative;
+  z-index: 16;
+  margin-block: auto;
+  width: min(100%, 540px);
+  display: flex;
+  justify-content: center;
+}
+
+.invitationCard {
+  position: relative;
+  width: 100%;
+  padding: clamp(2rem, 5vw, 3.2rem) clamp(1.4rem, 4vw, 2.75rem);
+  border-radius: 26px;
+  background: linear-gradient(170deg, rgba(255, 253, 248, 0.96) 0%, rgba(255, 245, 224, 0.94) 100%);
+  border: 1.5px solid rgba(200, 164, 93, 0.72);
+  box-shadow:
+    0 28px 70px rgba(66, 19, 33, 0.2),
+    inset 0 0 0 6px rgba(200, 164, 93, 0.14);
+  text-align: center;
+}
+
+.cardCornerTL,
+.cardCornerTR,
+.cardCornerBL,
+.cardCornerBR {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-color: var(--royal-maroon);
+  border-style: solid;
+  opacity: 0.7;
+}
+
+.cardCornerTL { top: 12px; left: 12px; border-width: 2px 0 0 2px; border-radius: 6px 0 0 0; }
+.cardCornerTR { top: 12px; right: 12px; border-width: 2px 2px 0 0; border-radius: 0 6px 0 0; }
+.cardCornerBL { bottom: 12px; left: 12px; border-width: 0 0 2px 2px; border-radius: 0 0 0 6px; }
+.cardCornerBR { bottom: 12px; right: 12px; border-width: 0 2px 2px 0; border-radius: 0 0 6px 0; }
+
+.cardSubtitle {
+  font-size: clamp(0.82rem, 1.3vw, 0.95rem);
+  font-weight: 600;
+  color: var(--royal-maroon);
+  margin-bottom: 0.5rem;
+}
+
+.brandTitle {
+  font-size: clamp(2.35rem, 6vw, 3.8rem);
+  color: var(--deep-burgundy);
+  line-height: 1.35;
+  padding-block: 0.08em;
+}
+
+.coupleTitle {
+  font-family: var(--font-serif-gu);
+  font-size: clamp(1.55rem, 3.6vw, 2.3rem);
+  font-weight: 700;
+  color: var(--vermilion);
+  margin-top: 0.35rem;
+  line-height: 1.45;
+}
+
+.welcomeLine {
+  font-size: clamp(1rem, 1.8vw, 1.18rem);
+  color: var(--ink-secondary);
+  margin-top: 0.35rem;
+  margin-bottom: 1.6rem;
+}
+
+.ctaButton {
+  padding: 0.95rem 2.2rem;
+  font-size: 1.05rem;
+}
+
+.bottomRitualBar {
+  position: relative;
+  z-index: 16;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(1rem, 4vw, 3rem);
+  padding-bottom: clamp(0.6rem, 2vh, 1.4rem);
+  pointer-events: none;
+}
+
+.diyaBox {
+  width: clamp(54px, 9vw, 82px);
+}
+
+.diyaSvg {
+  width: 100%;
+  height: auto;
+}
+
+.rangoliBox {
+  width: clamp(110px, 18vw, 162px);
+}
+
+.rangoliSvg {
+  width: 100%;
+  height: auto;
+}
+
+:global(.diya-flame-group) {
+  transform-origin: 60px 54px;
+  animation: flameFlicker 1.9s ease-in-out infinite alternate;
+}
+
+@keyframes flameFlicker {
+  0% { transform: scaleY(1) skewX(-1deg); opacity: 0.92; }
+  50% { transform: scaleY(1.07) skewX(2deg); opacity: 1; }
+  100% { transform: scaleY(0.95) skewX(-2deg); opacity: 0.9; }
+}
+
+@media (max-width: 600px) {
+  .garlandLeft,
+  .garlandRight {
+    display: none;
+  }
+
+  .toranSvg {
+    max-height: 82px;
+  }
+}

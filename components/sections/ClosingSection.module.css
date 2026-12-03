@@ -1,0 +1,83 @@
+.closingSection {
+  position: relative;
+  min-height: 84svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding-block: clamp(4.5rem, 8vw, 7rem) 3rem;
+  background: #1f060d;
+  color: var(--warm-ivory);
+}
+
+.bgPhotoWrap {
+  position: absolute;
+  inset: 0;
+  will-change: transform;
+}
+
+.closingImg {
+  object-fit: cover;
+  object-position: center;
+}
+
+.closingScrim {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(35, 8, 16, 0.54) 0%, rgba(22, 4, 9, 0.88) 100%);
+  z-index: 1;
+}
+
+.closingContent {
+  position: relative;
+  z-index: 4;
+  text-align: center;
+}
+
+.closingFrame {
+  background: rgba(38, 9, 17, 0.64);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1.5px solid rgba(227, 194, 125, 0.58);
+  border-radius: 30px;
+  padding: clamp(2.2rem, 5vw, 4rem) clamp(1.4rem, 4vw, 3.2rem);
+  box-shadow: 0 30px 70px rgba(10, 2, 5, 0.55);
+}
+
+.closingHeading {
+  font-size: clamp(1.75rem, 4vw, 3rem);
+  color: var(--antique-gold-bright);
+  line-height: 1.45;
+}
+
+.coupleSignature {
+  font-family: var(--font-serif-gu);
+  font-size: clamp(2rem, 4.8vw, 3.25rem);
+  font-weight: 800;
+  color: var(--warm-ivory);
+  margin-top: 0.4rem;
+}
+
+.closingSubline {
+  margin-top: 0.65rem;
+  font-size: clamp(1.02rem, 1.8vw, 1.24rem);
+  color: rgba(255, 248, 236, 0.9);
+}
+
+.datePlace {
+  margin-top: 0.55rem;
+  font-size: 0.94rem;
+  color: var(--antique-gold-bright);
+}
+
+.footerActions {
+  margin-top: 1.75rem;
+  display: flex;
+  justify-content: center;
+}
+
+.studioCredit {
+  margin-top: 1.75rem;
+  font-size: 0.86rem;
+  color: rgba(255, 248, 236, 0.7);
+}

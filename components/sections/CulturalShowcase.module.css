@@ -1,0 +1,193 @@
+.cultureSection {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #fff8ec 0%, #fcedd2 50%, #fff8ec 100%);
+}
+
+.toranBanner {
+  border-radius: 22px;
+  overflow: hidden;
+  background: rgba(255, 252, 246, 0.9);
+  border: 1.5px solid var(--border-gold);
+  box-shadow: var(--shadow-card);
+  margin-bottom: 2.2rem;
+}
+
+.toranMotionWrap {
+  transform-origin: top center;
+}
+
+.toranSvg {
+  width: 100%;
+  height: auto;
+  max-height: 120px;
+}
+
+.toranCaption {
+  padding: 0.75rem 1.25rem 1rem;
+  text-align: center;
+  font-size: 0.95rem;
+  color: var(--ink-secondary);
+}
+
+.motifsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.35rem;
+  margin-bottom: 2.75rem;
+}
+
+.motifCard {
+  background: rgba(255, 252, 246, 0.92);
+  border: 1px solid var(--border-gold);
+  border-radius: 22px;
+  padding: 1.5rem 1.25rem;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.motifCard h3 {
+  font-size: 1.25rem;
+  color: var(--deep-burgundy);
+  margin-top: 0.75rem;
+  margin-bottom: 0.35rem;
+}
+
+.motifCard p {
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+  line-height: 1.7;
+}
+
+.artStage {
+  position: relative;
+  width: 100%;
+  height: 165px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.artSvg {
+  width: 148px;
+  height: 148px;
+}
+
+.artSvgSmall {
+  position: relative;
+  z-index: 2;
+  width: 124px;
+  height: 124px;
+}
+
+.artSvgWide {
+  width: 184px;
+  height: 132px;
+}
+
+.diyaAuraLottie {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  pointer-events: none;
+}
+
+.mandapStage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.15rem;
+}
+
+.mandapViewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 520px;
+  border-radius: 26px;
+  overflow: hidden;
+  border: 2px solid var(--border-gold-strong);
+  box-shadow: var(--shadow-royal);
+}
+
+.mandapImg {
+  object-fit: cover;
+  object-position: center;
+}
+
+.mandapScrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 50%, rgba(28, 6, 12, 0.86) 100%);
+  pointer-events: none;
+}
+
+.mandapCaptionBox {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1.4rem 1.75rem;
+  color: var(--warm-ivory);
+  text-align: center;
+  font-family: var(--font-serif-gu);
+  font-size: clamp(1rem, 1.8vw, 1.3rem);
+}
+
+.curtain {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50.5%;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(100, 29, 45, 0.97) 0px,
+      rgba(66, 19, 33, 0.98) 28px,
+      rgba(120, 34, 52, 0.97) 56px
+    );
+  z-index: 4;
+  border-bottom: 5px solid var(--antique-gold-bright);
+  box-shadow: inset 0 0 60px rgba(15, 4, 8, 0.55);
+}
+
+.curtainLeft {
+  left: 0;
+  border-right: 3px solid var(--antique-gold-bright);
+}
+
+.curtainRight {
+  right: 0;
+  border-left: 3px solid var(--antique-gold-bright);
+}
+
+.curtainGarland {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(232, 185, 78, 0.35) 2px, transparent 2px);
+  background-size: 28px 28px;
+}
+
+.mandapControlRow {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 1024px) {
+  .motifsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 580px) {
+  .motifsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .mandapViewport {
+    aspect-ratio: 4 / 3;
+  }
+}

@@ -1,0 +1,307 @@
+/* ==========================================================================
+   SHUBHLAGNA — ROYAL GUJARATI WEDDING DESIGN SYSTEM
+   Theme: Royal Gujarati Wedding x Traditional Culture x Modern Cinematic
+   ========================================================================== */
+
+:root {
+  /* Primary Cultural Palette */
+  --royal-maroon: #641d2d;
+  --deep-burgundy: #421321;
+  --vermilion: #c83d32;
+  --antique-gold: #c8a45d;
+  --antique-gold-bright: #e3c27d;
+  --antique-gold-deep: #9d7a37;
+  --warm-ivory: #fff8ec;
+  --ivory-cream: #f8ecd9;
+  --ivory-soft: #fffcf6;
+  --haldi-yellow: #e8b94e;
+  --mehendi-green: #66764c;
+  --soft-peach: #ebc4a7;
+
+  /* Ink & Surface Semantics */
+  --ink-primary: #2d1218;
+  --ink-secondary: #5c3740;
+  --ink-muted: #7b5961;
+  --surface-card: rgba(255, 252, 246, 0.88);
+  --surface-glass-dark: rgba(45, 11, 20, 0.72);
+  --border-gold: rgba(200, 164, 93, 0.38);
+  --border-gold-strong: rgba(200, 164, 93, 0.72);
+
+  /* Typography */
+  --font-serif-gu: var(--font-gujarati-serif), "Noto Serif Gujarati", Georgia, serif;
+  --font-sans-gu: var(--font-gujarati-sans), "Noto Sans Gujarati", system-ui, -apple-system, sans-serif;
+  --font-serif-latin: var(--font-latin-serif), "Noto Serif", Georgia, serif;
+
+  /* Elevation & Shadows */
+  --shadow-royal: 0 24px 60px rgba(45, 11, 20, 0.16);
+  --shadow-card: 0 14px 36px rgba(66, 19, 33, 0.1);
+  --shadow-gold-glow: 0 0 36px rgba(200, 164, 93, 0.28);
+
+  /* Layout Rhythm */
+  --container-max: 1240px;
+  --container-narrow: 920px;
+  --section-pad-y: clamp(4.5rem, 8vw, 7.5rem);
+  --radius-arch: 180px 180px 18px 18px;
+  --radius-card: 18px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: auto;
+  overflow-x: clip;
+  background-color: var(--warm-ivory);
+  color: var(--ink-primary);
+}
+
+body {
+  font-family: var(--font-sans-gu);
+  background-color: var(--warm-ivory);
+  color: var(--ink-primary);
+  line-height: 1.75;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Gujarati Typography Safeguards: generous leading & padding prevent matra clipping */
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif-gu);
+  font-weight: 700;
+  line-height: 1.42;
+  letter-spacing: 0;
+  color: var(--deep-burgundy);
+}
+
+p,
+span,
+label,
+input,
+textarea,
+select,
+button,
+a {
+  font-family: inherit;
+}
+
+p {
+  line-height: 1.85;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--antique-gold);
+  outline-offset: 3px;
+}
+
+::selection {
+  background-color: rgba(200, 164, 93, 0.3);
+  color: var(--deep-burgundy);
+}
+
+/* Shared Layout Primitives */
+.container {
+  width: min(100% - 2.25rem, var(--container-max));
+  margin-inline: auto;
+}
+
+.container-narrow {
+  width: min(100% - 2.25rem, var(--container-narrow));
+  margin-inline: auto;
+}
+
+.section-shell {
+  position: relative;
+  padding-block: var(--section-pad-y);
+  overflow-x: clip;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 720px;
+  margin-inline: auto;
+  margin-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-sans-gu);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--royal-maroon);
+  padding: 0.35rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-gold);
+  background: rgba(200, 164, 93, 0.12);
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.section-title {
+  font-size: clamp(1.95rem, 4.2vw, 3.35rem);
+  line-height: 1.4;
+  padding-block: 0.15em;
+  color: var(--deep-burgundy);
+}
+
+.section-subtitle {
+  margin-top: 0.85rem;
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  color: var(--ink-secondary);
+  line-height: 1.85;
+}
+
+/* Subtle Bandhani Dot Background Texture */
+.bg-bandhani-ivory {
+  background-color: var(--warm-ivory);
+  background-image:
+    radial-gradient(rgba(200, 164, 93, 0.14) 1.2px, transparent 1.2px),
+    radial-gradient(rgba(100, 29, 45, 0.05) 1px, transparent 1px);
+  background-size: 34px 34px;
+  background-position: 0 0, 17px 17px;
+}
+
+.bg-royal-burgundy {
+  background: radial-gradient(circle at 50% 20%, #641d2d 0%, #421321 58%, #2a0a14 100%);
+  color: var(--warm-ivory);
+}
+
+/* Word / Grapheme Safe Reveal Helpers */
+.split-word-wrap {
+  display: inline-block;
+  overflow: visible;
+  vertical-align: baseline;
+  margin-inline-end: 0.28em;
+}
+
+.split-word {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+.split-grapheme {
+  display: inline-block;
+  will-change: transform, opacity;
+}
+
+/* Luxury Royal Buttons */
+.btn-royal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.9rem 1.85rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+  background: linear-gradient(135deg, var(--royal-maroon) 0%, var(--deep-burgundy) 100%);
+  color: var(--warm-ivory);
+  border: 1px solid rgba(200, 164, 93, 0.65);
+  box-shadow: 0 12px 28px rgba(66, 19, 33, 0.22);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, background 0.28s ease;
+}
+
+.btn-royal:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 36px rgba(66, 19, 33, 0.28), 0 0 24px rgba(200, 164, 93, 0.32);
+}
+
+.btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.9rem 1.85rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
+  background: linear-gradient(135deg, #e2c17b 0%, #c8a45d 52%, #b0883f 100%);
+  color: #2c0b14;
+  border: 1px solid rgba(255, 248, 236, 0.65);
+  box-shadow: 0 12px 28px rgba(45, 11, 20, 0.28);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 36px rgba(45, 11, 20, 0.34), 0 0 28px rgba(232, 185, 78, 0.45);
+}
+
+.btn-outline-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  padding: 0.78rem 1.5rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.5;
+  border: 1px solid var(--border-gold-strong);
+  color: var(--royal-maroon);
+  background: rgba(255, 248, 236, 0.72);
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.btn-outline-gold:hover {
+  background: var(--royal-maroon);
+  color: var(--warm-ivory);
+  transform: translateY(-1px);
+}
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--warm-ivory);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--antique-gold), var(--royal-maroon));
+  border-radius: 999px;
+}

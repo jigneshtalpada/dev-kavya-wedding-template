@@ -1,0 +1,177 @@
+.storySection {
+  position: relative;
+  overflow: hidden;
+}
+
+.storyHeader {
+  margin-bottom: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.eyebrowDark {
+  color: var(--antique-gold-bright);
+  background: rgba(200, 164, 93, 0.14);
+  border-color: rgba(227, 194, 125, 0.45);
+}
+
+.titleLight {
+  color: var(--warm-ivory);
+}
+
+.subtitleLight {
+  color: rgba(255, 248, 236, 0.8);
+}
+
+.pinStage {
+  position: relative;
+  width: 100%;
+  padding-inline: clamp(1rem, 4vw, 3.5rem);
+  padding-block: 1rem 2rem;
+}
+
+.timelineTrackWrap {
+  position: relative;
+  height: 3px;
+  max-width: 1200px;
+  margin-inline: auto;
+  margin-bottom: 2rem;
+  overflow: hidden;
+  border-radius: 999px;
+}
+
+.timelineTrackBg {
+  position: absolute;
+  inset: 0;
+  background: rgba(227, 194, 125, 0.22);
+}
+
+.timelineTrackFill {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #e8b94e, #c83d32, #e3c27d);
+  transform-origin: left center;
+  transform: scaleX(0);
+}
+
+.cardsRail {
+  display: flex;
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  align-items: stretch;
+  will-change: transform;
+}
+
+.storyCard {
+  flex: 0 0 clamp(320px, 34vw, 440px);
+  display: flex;
+  flex-direction: column;
+  background: rgba(255, 248, 236, 0.06);
+  border: 1px solid rgba(227, 194, 125, 0.34);
+  border-radius: 24px;
+  padding: 1.25rem;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 24px 48px rgba(15, 4, 8, 0.35);
+}
+
+.cardTopMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.9rem;
+}
+
+.chapterNumber {
+  font-family: var(--font-serif-gu);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--antique-gold-bright);
+  line-height: 1.2;
+}
+
+.chapterSeason {
+  font-size: 0.84rem;
+  color: rgba(255, 248, 236, 0.78);
+  padding: 0.24rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid rgba(227, 194, 125, 0.28);
+}
+
+.imageFrame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(227, 194, 125, 0.35);
+}
+
+.storyImg {
+  object-fit: cover;
+  object-position: center 25%;
+  transition: transform 0.6s ease;
+}
+
+.storyCard:hover .storyImg {
+  transform: scale(1.04);
+}
+
+.stepPill {
+  position: absolute;
+  bottom: 0.7rem;
+  right: 0.7rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(42, 11, 20, 0.8);
+  color: var(--antique-gold-bright);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.cardBody {
+  padding-top: 1.15rem;
+}
+
+.chapterTitle {
+  font-size: clamp(1.32rem, 2.2vw, 1.65rem);
+  color: var(--antique-gold-bright);
+  margin-bottom: 0.45rem;
+}
+
+.chapterDesc {
+  font-size: 0.96rem;
+  color: rgba(255, 248, 236, 0.88);
+  line-height: 1.8;
+}
+
+@media (max-width: 1023px) {
+  .timelineTrackWrap {
+    display: none;
+  }
+
+  .cardsRail {
+    flex-direction: column;
+    position: relative;
+    max-width: 640px;
+    margin-inline: auto;
+    padding-left: 1.35rem;
+    border-left: 2px dashed rgba(227, 194, 125, 0.42);
+  }
+
+  .storyCard {
+    flex: none;
+    width: 100%;
+    position: relative;
+  }
+
+  .storyCard::before {
+    content: "";
+    position: absolute;
+    left: -1.78rem;
+    top: 1.65rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--antique-gold-bright);
+    border: 2px solid var(--deep-burgundy);
+    box-shadow: 0 0 12px rgba(232, 185, 78, 0.65);
+  }
+}
